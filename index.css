@@ -1,0 +1,102 @@
+/* Body & background */
+body {
+    background-image: url("Walking.jpg");
+    background-size: cover;
+    font-family: "DejaVu Sans Mono", monospace;
+    font-weight: bold;
+    text-align: center;
+    color: white;
+    background-position: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* Main container */
+.container {
+    background: rgba(0, 0, 0, 0.3);
+    max-width: 50%;
+    margin: 20px auto;
+    padding: 20px;
+    border: 2px solid white;
+    border-radius: 10px; /* fixed typo */
+    box-sizing: border-box;
+    transition: all 0.3s ease; /* smooth resizing */
+}
+
+/* Headings */
+h1 {
+    margin: 10px 0;
+}
+
+h2 {
+    font-size: 50px;
+    margin: 0 0 20px 0;
+}
+
+/* Flex containers for buttons */
+#top-btn, #bottom-btn {
+    display: flex;
+    flex-wrap: wrap;       /* allows wrapping on smaller screens */
+    justify-content: center;
+    gap: 10px;             /* space between buttons */
+    margin-bottom: 10px;
+}
+
+/* Buttons general style */
+button {
+    border: 0.5px solid red;
+    padding: 10px;
+    color: black;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    background: rgba(255, 255, 255, 0.6);
+    flex: 1 1 150px;       /* flex-grow, flex-shrink, base width */
+    max-width: 200px;      /* optional max width */
+    margin: 5px;
+    transition: all 0.3s ease; /* smooth adjustment on resize or hover */
+}
+
+/* Increment buttons */
+.increment-btn {
+    background: rgba(255, 255, 255, 0.6);
+}
+
+/* Save/reset buttons */
+.save-btn {
+    background: rgba(255, 255, 255, 0.6);
+}
+
+/* Hover effects for better interactivity */
+button:hover {
+    background: rgba(255, 255, 255, 0.8);
+    transform: translateY(-2px);
+}
+
+#save-el {
+    text-align: center;
+    white-space: normal; /* allows wrapping */
+    margin-top: 15px;
+}
+
+
+/* Responsive adjustments for smaller screens */
+@media screen and (max-width: 600px) {
+    button {
+        flex: 1 1 90%;   /* full width on small screens */
+        max-width: none;
+    }
+
+    .container {
+        max-width: 90%;  /* container takes more width on mobile */
+        padding: 15px;
+    }
+}
+
+/* Very small screens tweaks */
+@media screen and (max-width: 400px) {
+    button {
+        padding: 8px;
+        font-size: 14px;
+    }
+}
